@@ -1,0 +1,126 @@
+{
+  "before": [
+    {
+      "region": "Cibao Nordeste",
+      "n": 221,
+      "positive_rate": 0.6425339366515838,
+      "tpr": 0.9436619718309859
+    },
+    {
+      "region": "Cibao Noroeste",
+      "n": 46,
+      "positive_rate": 0.5217391304347826,
+      "tpr": 0.8888888888888888
+    },
+    {
+      "region": "Cibao Norte",
+      "n": 602,
+      "positive_rate": 0.6046511627906976,
+      "tpr": 0.9373297002724795
+    },
+    {
+      "region": "Cibao Sur",
+      "n": 439,
+      "positive_rate": 0.6082004555808656,
+      "tpr": 0.9372693726937269
+    },
+    {
+      "region": "El Valle",
+      "n": 184,
+      "positive_rate": 0.6358695652173914,
+      "tpr": 0.9565217391304348
+    },
+    {
+      "region": "Enriquillo",
+      "n": 78,
+      "positive_rate": 0.6410256410256411,
+      "tpr": 0.9591836734693877
+    },
+    {
+      "region": "Higuamo",
+      "n": 231,
+      "positive_rate": 0.6277056277056277,
+      "tpr": 0.9452054794520548
+    },
+    {
+      "region": "Ozama",
+      "n": 1250,
+      "positive_rate": 0.6264,
+      "tpr": 0.9377382465057179
+    },
+    {
+      "region": "Valdesia",
+      "n": 613,
+      "positive_rate": 0.598694942903752,
+      "tpr": 0.920844327176781
+    },
+    {
+      "region": "Yuma",
+      "n": 336,
+      "positive_rate": 0.6130952380952381,
+      "tpr": 0.9320388349514563
+    }
+  ],
+  "after": [
+    {
+      "region": "Cibao Nordeste",
+      "n": 221,
+      "positive_rate": 0.6425339366515838,
+      "tpr": 0.9436619718309859
+    },
+    {
+      "region": "Cibao Noroeste",
+      "n": 46,
+      "positive_rate": 0.5869565217391305,
+      "tpr": 0.9259259259259259
+    },
+    {
+      "region": "Cibao Norte",
+      "n": 602,
+      "positive_rate": 0.6046511627906976,
+      "tpr": 0.9373297002724795
+    },
+    {
+      "region": "Cibao Sur",
+      "n": 439,
+      "positive_rate": 0.6082004555808656,
+      "tpr": 0.9372693726937269
+    },
+    {
+      "region": "El Valle",
+      "n": 184,
+      "positive_rate": 0.6358695652173914,
+      "tpr": 0.9565217391304348
+    },
+    {
+      "region": "Enriquillo",
+      "n": 78,
+      "positive_rate": 0.6410256410256411,
+      "tpr": 0.9591836734693877
+    },
+    {
+      "region": "Higuamo",
+      "n": 231,
+      "positive_rate": 0.6277056277056277,
+      "tpr": 0.9452054794520548
+    },
+    {
+      "region": "Ozama",
+      "n": 1250,
+      "positive_rate": 0.6264,
+      "tpr": 0.9377382465057179
+    },
+    {
+      "region": "Valdesia",
+      "n": 613,
+      "positive_rate": 0.598694942903752,
+      "tpr": 0.920844327176781
+    },
+    {
+      "region": "Yuma",
+      "n": 336,
+      "positive_rate": 0.6130952380952381,
+      "tpr": 0.9320388349514563
+    }
+  ]
+}

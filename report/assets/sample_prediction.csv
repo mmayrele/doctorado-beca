@@ -1,0 +1,2 @@
+probability,threshold,priority_label,explanation,model_name
+0.6172740869637845,0.5700000000000001,media,Probabilidad estimada: 0.617. Factores favorables: documentacion solida. ,random_forest
